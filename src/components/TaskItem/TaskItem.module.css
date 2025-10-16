@@ -1,0 +1,18 @@
+.item {
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  background:white;
+  padding:10px;
+  border-radius:8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.left { margin-top:4px; }
+.content { flex:1; }
+.titleRow { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+.title { font-weight:600; }
+.titleCompleted { text-decoration:line-through; color:#A0AEC0; font-weight:600; }
+.actions { display:flex; gap:8px; align-items:center; }
+.edit { text-decoration:none; font-size:13px; color:#2B6CB0; }
+.delete { border:none; background:transparent; color:#E53E3E; cursor:pointer; font-size:13px; }
+.desc { color:#4A5568; margin-top:6px; font-size:14px; }
